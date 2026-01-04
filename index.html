@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OMAR STORE</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<header>
+    <h1> KILWA STORE</h1>
+    <p>اختر باقة الروبكس</p>
+</header>
+
+<section class="owner-info">
+    📞 01274796880 <br>
+    📧 MOAZXU6368@GMAIL.COM
+</section>
+
+<!-- باقات -->
+<main class="packs" id="packCards">
+    <div class="card" onclick="selectPack(140)">
+        <h2>140 Robux</h2>
+        <span>50 Coins</span>
+    </div>
+    <div class="card" onclick="selectPack(280)">
+        <h2>280 Robux</h2>
+        <span>100 Coins</span>
+    </div>
+    <div class="card" onclick="selectPack(420)">
+        <h2>420 Robux</h2>
+        <span>150 Coins</span>
+    </div>
+      <div class="card" onclick="selectPack(560)">
+        <h2>560 Robux</h2>
+        <span>200 Coins</span>
+    </div>
+</main>
+
+<!-- فورم الطلب -->
+<section class="order hidden" id="orderForm">
+    <p id="packInfo"></p>
+    <input id="username" placeholder="Roblox Username">
+    <input id="contact" placeholder="رقم الهاتف أو الإيميل">
+    <button onclick="sendOrder()">إرسال الطلب</button>
+    <p id="msg"></p>
+</section>
+
+<!-- زر الأدمن -->
+<div id="adminBtn" onclick="toggleAdmin()">⚙️</div>
+
+<!-- لوحة الأدمن -->
+<section class="admin hidden" id="adminPanel">
+    <h2>لوحة التحكم</h2>
+    <input type="password" id="adminPass" placeholder="كلمة المرور">
+    <button onclick="loginAdmin()">دخول</button>
+
+    <div id="adminArea" class="hidden">
+        <button class="logout" onclick="logoutAdmin()">خروج</button>
+        <div id="stats"></div>
+        <table>
+            <thead>
+                <tr>
+                    <th>#</th>
+                    <th>المستخدم</th>
+                    <th>Robux</th>
+                    <th>Coins</th>
+                    <th>التواصل</th>
+                    <th>الحالة</th>
+                    <th>حذف</th>
+                </tr>
+            </thead>
+            <tbody id="ordersBody"></tbody>
+        </table>
+    </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
